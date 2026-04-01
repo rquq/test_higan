@@ -1,0 +1,15 @@
+# Machine Learning / Logs
+wandb/
+checkpoints/
+*.pth
+*.pt
+
+# IDEs
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
